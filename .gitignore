@@ -7,3 +7,15 @@ play_mode.txt
 train_mode.txt
 *.log
 .DS_Store
+# AI model files
+snake_dqn.pth
+snake_memory.pkl
+*.pth
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# logs / stats (nếu muốn)
+stats.json
