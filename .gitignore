@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+snake_dqn.pth
+snake_memory.pkl
+stats.json
+play_mode.txt
+train_mode.txt
+*.log
+.DS_Store
